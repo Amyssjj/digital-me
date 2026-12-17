@@ -28,11 +28,11 @@
   "dependencies": {
     "@digital-me/brain-orchestrator": "workspace:*",
     "@digital-me/contracts": "workspace:*",
-    "typebox": "^1.4.7",
+    "typebox": "^1.4.9",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
