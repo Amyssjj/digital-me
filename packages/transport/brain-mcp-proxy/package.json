@@ -33,10 +33,10 @@
   },
   "dependencies": {
     "@digital-me/contracts": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2"
+    "@modelcontextprotocol/sdk": "^1.32.3"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
